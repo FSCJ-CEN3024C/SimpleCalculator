@@ -3,6 +3,10 @@
 // 1/9/2024
 // Template for calculator application
 
+// Phillip Holzschuh
+// 1/18/2026
+// Added Calculator Operations Methods
+
 package edu.fscj.cen3024c.simplecalculator;
 
 import org.springframework.boot.SpringApplication;
