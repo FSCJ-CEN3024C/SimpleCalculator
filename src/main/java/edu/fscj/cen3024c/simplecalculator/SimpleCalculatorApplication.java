@@ -3,6 +3,11 @@
 // 1/9/2024
 // Template for calculator application
 
+// SimpleCalculatorApplication.java
+// J.Robinson
+// 1/18/2026
+// Updating code for calculator application
+
 package edu.fscj.cen3024c.simplecalculator;
 
 import org.springframework.boot.SpringApplication;
@@ -31,4 +36,20 @@ public class SimpleCalculatorApplication {
         result = subtract(number1, number2);
         System.out.println("Add result is: " + result);
     }
+        public static int multiply(int a,int b) {
+          return a*b;
+    }
+    
+        public static int divide(int a,int b) {
+          return a/b;
+    }
+      
+        public static int add(int a,int b) {
+          return a+b;
+    }
+      
+        public static int subtract(int a,int b) {
+          return a-b;
+    }
+
 }
