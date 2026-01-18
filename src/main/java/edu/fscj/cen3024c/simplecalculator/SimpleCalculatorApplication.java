@@ -1,6 +1,6 @@
 // SimpleCalculatorApplication.java
-// D. Singletary
-// 1/9/2024
+// C. Raven
+// 1/18/2026
 // Template for calculator application
 
 package edu.fscj.cen3024c.simplecalculator;
@@ -31,4 +31,24 @@ public class SimpleCalculatorApplication {
         result = subtract(number1, number2);
         System.out.println("Add result is: " + result);
     }
+
+    // New Methods
+    public static int add(int a, int b) {
+        return a + b;
+    }
+
+    public static int subtract(int a, int b) {
+        return a - b;
+    }
+
+    public static int multiply(int a, int b) {
+        return a * b;
+    }
+
+    public static int divide(int a, int b) {
+        return a / b;
+    }
+
 }
+
+
